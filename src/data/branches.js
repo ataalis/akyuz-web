@@ -1,9 +1,23 @@
 import ayvalikImage from '../assets/branches/ayvalik.png'
-import bigaImage from '../assets/branches/biga.png'
-import canakkaleImage from '../assets/branches/canakkale.png'
 import edremitImage from '../assets/branches/edremit.png'
 import ezineImage from '../assets/branches/ezine.png'
 import izmirImage from '../assets/branches/izmir-merkez.png'
+import canakkale1 from '../assets/branches/canakkale/canakkale-1.png'
+import canakkale2 from '../assets/branches/canakkale/canakkale-2.png'
+import canakkale3 from '../assets/branches/canakkale/canakkale-3.png'
+import canakkale4 from '../assets/branches/canakkale/canakkale-4.png'
+import canakkale5 from '../assets/branches/canakkale/canakkale-5.png'
+import biga1 from '../assets/branches/biga/biga-1.png'
+import biga2 from '../assets/branches/biga/biga-2.png'
+import biga3 from '../assets/branches/biga/biga-3.png'
+import biga4 from '../assets/branches/biga/biga-4.png'
+import biga5 from '../assets/branches/biga/biga-5.png'
+import biga6 from '../assets/branches/biga/biga-6.png'
+import biga7 from '../assets/branches/biga/biga-7.png'
+import biga8 from '../assets/branches/biga/biga-8.png'
+
+const bigaGallery = [biga1, biga2, biga3, biga4, biga5, biga6, biga7, biga8]
+const canakkaleGallery = [canakkale1, canakkale2, canakkale3, canakkale4, canakkale5]
 
 export const branches = [
   {
@@ -26,7 +40,8 @@ export const branches = [
     slug: 'canakkale',
     name: 'Çanakkale Şubesi',
     coordinates: [40.1467, 26.4086],
-    image: canakkaleImage,
+    image: canakkale1,
+    gallery: canakkaleGallery,
     regions: 'Çanakkale, Kepez, Lapseki, Umurbey, Çardak, Dardanos',
     phones: ['0 286 217 98 95'],
     contacts: [
@@ -60,7 +75,8 @@ export const branches = [
     slug: 'biga',
     name: 'Biga Şubesi',
     coordinates: [40.2286, 27.2422],
-    image: bigaImage,
+    image: biga1,
+    gallery: bigaGallery,
     regions: 'Biga, Balıklıçeşme, Karabiga, Çan, Yenice, Etili',
     phones: ['0 534 700 37 09'],
     contacts: [{ name: 'Dilek Bekel Aktuğ', phone: '0 (539) 552 63 33' }],

@@ -1,4 +1,5 @@
 import { Link, Navigate, useParams } from 'react-router-dom'
+import BranchGallery from '../components/BranchGallery'
 import BranchLocationMap from '../components/BranchLocationMap'
 import SectionReveal from '../components/SectionReveal'
 import { getBranchBySlug } from '../data/branches'
@@ -27,9 +28,13 @@ function BranchDetail() {
 
       <SectionReveal className="px-6 py-[4.75rem] lg:px-10">
         <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-2 lg:gap-12">
-          <div className="overflow-hidden rounded-2xl border border-slate-200/90 bg-brand-elevated shadow-soft">
-            <img src={branch.image} alt={branch.name} className="h-full min-h-[280px] w-full object-cover" />
-          </div>
+          {branch.gallery?.length ? (
+            <BranchGallery images={branch.gallery} name={branch.name} />
+          ) : (
+            <div className="overflow-hidden rounded-2xl border border-slate-200/90 bg-brand-elevated shadow-soft">
+              <img src={branch.image} alt={branch.name} className="h-full min-h-[280px] w-full object-cover" />
+            </div>
+          )}
 
           <div className="rounded-2xl border border-slate-200/90 bg-brand-elevated p-8 shadow-soft">
             <h2 className="text-2xl font-semibold tracking-[-0.025em] text-brand-foreground">Şube bilgileri</h2>

@@ -13,7 +13,7 @@ const services = [
 ]
 
 const MAIL_TEKLIF =
-  'mailto:info@akyuz.com?subject=' + encodeURIComponent('Teklif talebi — AKYÜZ Lojistik')
+  'mailto:gencakyuz@hotmail.com?subject=' + encodeURIComponent('Teklif talebi — AKYÜZ Lojistik')
 
 function Home() {
   return (

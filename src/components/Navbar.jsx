@@ -7,7 +7,7 @@ const links = [
 ]
 
 const MAIL_HREF =
-  'mailto:info@akyuz.com?subject=' + encodeURIComponent('İletişim — AKYÜZ Lojistik')
+  'mailto:gencakyuz@hotmail.com?subject=' + encodeURIComponent('İletişim — AKYÜZ Lojistik')
 
 const WA_HREF = 'https://wa.me/905304251863'
 

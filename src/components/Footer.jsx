@@ -79,8 +79,8 @@ function Footer() {
             </p>
 
             <p>
-              <a href="mailto:info@akyuz.com" className="transition duration-200 hover:text-white">
-                info@akyuz.com
+              <a href="mailto:gencakyuz@hotmail.com" className="transition duration-200 hover:text-white">
+                gencakyuz@hotmail.com
               </a>
             </p>
 
